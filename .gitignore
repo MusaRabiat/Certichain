@@ -1,0 +1,99 @@
+# --- Core Node/TypeScript ---
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Package managers
+pnpm-lock.yaml
+package-lock.json
+yarn-error.log
+
+# Logs & diagnostics
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.pid
+*.seed
+*.pid.lock
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.csv
+*.dat
+*.out
+*.tmp
+
+# Env & secrets
+.env
+.env.*
+!config/.env.example
+**/.env.local
+**/.envrc
+
+# IDE/editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python (potential OCR helpers)
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.venv/
+venv/
+
+# Docker / Compose
+*.tar
+docker-data/
+
+# Kubernetes / Helm generated
+*.tgz
+
+# Smart contract / Clarinet artifacts
+clarinet/deployments/
+**/clarinet/deployments/
+clarinet/cache/
+
+# Test artifacts
+reports/
+junit.xml
+
+# Augment exclusion
+augment/
+.augment/
+*.augment.*
+
+# PRD and planning docs (kept private)
+docs/CertiChain_PRD.md
+docs/**/*.private.md
+
+# Misc
+tmp/
+temp/
+.cache/
+.nyc_output/
+
+# Generated types / API clients (regenerate on build)
+**/generated/
+
+# Local IPFS repo (if used for dev)
+.ipfs/
+
+# Coverage & analysis
+lcov.info
+
+# Do not ignore placeholder READMEs
+!**/README.md
