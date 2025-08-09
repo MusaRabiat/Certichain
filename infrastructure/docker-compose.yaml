@@ -1,0 +1,9 @@
+# docker-compose placeholder (no runnable services yet)
+version: '3.9'
+services:
+  # Example placeholder; actual service containers will be added when implemented.
+  placeholder:
+    image: alpine:3.19
+    command: ["/bin/sh", "-c", "echo 'CertiChain scaffold environment' && sleep 3600"]
+    deploy:
+      replicas: 1

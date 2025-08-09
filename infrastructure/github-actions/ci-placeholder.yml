@@ -1,0 +1,9 @@
+# GitHub Actions CI placeholder (real workflows to be defined later)
+name: ci-placeholder
+on: [push]
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Echo placeholder
+        run: echo "CI pipeline placeholder for CertiChain"
